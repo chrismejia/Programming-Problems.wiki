@@ -2,9 +2,9 @@
 
 ## NB: All problem links are spoiler-free!
 
-All links in this README and problem source READMEs open the folder which displays **the original problem prompt**!
+All links in all tables open the folder which displays **the unsolved problem prompt**!
 
-My notes and JS files are also available to show my answer and steps taken so far.
+My notes and answers as JS files are also available to show my answer and steps taken to get there.
 
 ### Last 5 Completed
 
