@@ -24,7 +24,7 @@ My notes and answers as JS files are also available to show my answer and steps 
 
 | Problem                           | Source | Revisited   | Code Link                           |
 | --------------------------------- | ------ | ----------- | ----------------------------------- |
-| #354 [Easy]: Integer Complexity 1 | DAILY  | 07-Sep-2018 | [Problem](Update link after commit) |
+| #354 [Easy]: Integer Complexity 1 | DAILY  | 07-Sep-2018 | [Problem](https://git.io/fAzMg)     |
 | #4 - Largest palindrome product   | EULER  | 30-Jul-2018 | [Prob 4](https://git.io/fARt6)      |
 | #5 - Smallest multiple            | EULER  | 31-Jul-2018 | [Prob 5](https://git.io/fARtX)      |
 | #7 - 10 001st prime               | EULER  | 29-Jul-2018 | [Prob 7](https://git.io/fARtM)      |
