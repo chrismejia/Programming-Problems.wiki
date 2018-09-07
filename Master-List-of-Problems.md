@@ -6,10 +6,11 @@ All links in all tables open the folder which displays **the unsolved problem pr
 
 My notes and answers as JS files are also available to show my answer and steps taken to get there.
 
-### Completed (8)
+### Completed (9)
 
 | Problem                          | Source | Completed   | Code Link                       |
 | -------------------------------- | ------ | ----------- | ------------------------------- |
+| Median of Two Sorted Arrays      | LEET   | 07-Sep-2018 | [Problem](https://git.io/fAzud) |
 | Longest Non-repeating Substring  | LEET   | 07-Sep-2018 | [Problem](https://git.io/fAz0T) |
 | Two Sum                          | LEET   | 06-Sep-2018 | [Problem](https://git.io/fAzUw) |
 | #76: Title Case [Easy]           | DAILY  | 05-Sep-2018 | [Problem](https://git.io/fAREH) |
